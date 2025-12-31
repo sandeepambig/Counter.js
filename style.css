@@ -1,0 +1,28 @@
+
+*{
+    box-sizing: border-box;
+}
+body{
+    text-align: center;
+}
+button{
+    padding: 10px 16px;
+    background-color: aqua;
+    width: 3rem;
+    height: 3rem;
+    border-radius: 10px;
+    font-size: 32px;
+}
+.changeBy {
+
+    width: 5rem;
+    height: 2rem;
+    font-size: 1rem;
+    margin: 16px 5px;
+
+}
+.reset{
+    width: 5rem;
+    height: 2rem;
+    font-size: 1rem;
+}
